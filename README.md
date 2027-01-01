@@ -6,8 +6,12 @@
 
 轻松连接 · 自由分流 · 个性外观
 
-[![Android 1.2.17](https://img.shields.io/badge/Android-1.2.17-34D399?style=for-the-badge&logo=android&logoColor=white)](https://github.com/jtmyd-top/XPIG-Releases/releases/tag/android-v1.2.17)
-[![Windows 1.1.12](https://img.shields.io/badge/Windows-1.1.12-818CF8?style=for-the-badge&logoColor=white)](https://github.com/jtmyd-top/XPIG-Releases/releases/tag/windows-v1.1.12)
+**[XPIG Next 2.0 预览版 · Fix 19](https://github.com/jtmyd-top/XPIG-Releases/releases/tag/next-preview2-fix19)**　·　[Windows x64](https://github.com/jtmyd-top/XPIG-Releases/releases/download/next-preview2-fix19/XPIG-Next-2.0-preview2-fix19-Windows-x64-Setup.exe)　/　[Android ARM64](https://github.com/jtmyd-top/XPIG-Releases/releases/download/next-preview2-fix19/XPIG-Next-2.0-preview2-fix19-Android-arm64.apk)
+
+XPIG 1.x 稳定版
+
+[![原版 Android 1.2.22](https://img.shields.io/badge/Android-1.2.22-34D399?style=for-the-badge&logo=android&logoColor=white)](https://github.com/jtmyd-top/XPIG-Releases/releases/tag/android-v1.2.22)
+[![原版 Windows 1.1.18](https://img.shields.io/badge/Windows-1.1.18-818CF8?style=for-the-badge&logoColor=white)](https://github.com/jtmyd-top/XPIG-Releases/releases/tag/windows-v1.1.18)
 
 [下载客户端](#下载客户端) · [功能一览](#功能一览) · [安装与更新](#安装与更新) · [常见问题](#常见问题)
 
@@ -17,18 +21,31 @@
 
 ## 下载客户端
 
-选择你的设备，直接下载安装包。两个平台独立维护版本号，请使用对应平台的入口。
+### XPIG Next 2.0 预览版 · Fix 19
+
+一键签到，原地查看奖励；点击「抽一次」直接使用积分抽奖。 [更新说明与校验文件](https://github.com/jtmyd-top/XPIG-Releases/releases/tag/next-preview2-fix19)
+
+| 平台 | 版本 | 安装包 |
+| :--- | :--- | :--- |
+| Windows 10 / 11 · x64 | 2.0.0.219 | [**下载 EXE →**](https://github.com/jtmyd-top/XPIG-Releases/releases/download/next-preview2-fix19/XPIG-Next-2.0-preview2-fix19-Windows-x64-Setup.exe) |
+| Android 10 及以上 · ARM64 | 2.0 Preview 2 · 构建 20019 | [**下载 APK →**](https://github.com/jtmyd-top/XPIG-Releases/releases/download/next-preview2-fix19/XPIG-Next-2.0-preview2-fix19-Android-arm64.apk) |
+
+Next 独立于原版。Fix 18 可通过启动提示或「设置 → 检查更新」升级。Windows 预览包使用自签名测试证书，不是商业签名。
+
+### XPIG 1.x 稳定版
+
+原版用户请使用下表。两个平台独立维护版本号。
 
 | 平台 | 当前版本 | 系统要求 | GitHub 下载 | 备用入口 |
 | :--- | :--- | :--- | :--- | :--- |
-| **Android 手机 / 平板** | **1.2.17** · 构建 2032 | Android 10 及以上；ARM64 | [**下载 APK →**](https://github.com/jtmyd-top/XPIG-Releases/releases/download/android-v1.2.17/xpig-client-v1.2.17.apk) | [直连镜像](https://zz.xddgu.com/downloads/xpig-client-v1.2.17.apk) |
-| **Windows 电脑** | **1.1.12** · 构建 122 | Windows 10 / 11 · x64 | [**下载安装程序 →**](https://github.com/jtmyd-top/XPIG-Releases/releases/download/windows-v1.1.12/xpig-windows-1.1.12-x64-setup.exe) | [直连镜像](https://zz.xddgu.com/downloads/xpig-windows-1.1.12-x64-setup.exe) |
+| **Android 手机 / 平板** | **1.2.22** · 构建 2037 | Android 10 及以上；ARM64 | [**下载 APK →**](https://github.com/jtmyd-top/XPIG-Releases/releases/download/android-v1.2.22/xpig-client-v1.2.22.apk) | [直连镜像](https://zz.xddgu.com/downloads/xpig-client-v1.2.22.apk) |
+| **Windows 电脑** | **1.1.18** · 构建 128 | Windows 10 / 11 · x64 | [**下载安装程序 →**](https://github.com/jtmyd-top/XPIG-Releases/releases/download/windows-v1.1.18/xpig-windows-1.1.18-x64-setup.exe) | [直连镜像](https://zz.xddgu.com/downloads/xpig-windows-1.1.18-x64-setup.exe) |
 
 > **Windows 最低可用版本：1.1.9（119）。** 低于此版本的客户端收到版本策略后，需要升级才能继续使用。
 
-[查看 Android 更新说明](https://github.com/jtmyd-top/XPIG-Releases/releases/tag/android-v1.2.17) · [查看 Windows 更新说明](https://github.com/jtmyd-top/XPIG-Releases/releases/tag/windows-v1.1.12) · [浏览全部发布记录](https://github.com/jtmyd-top/XPIG-Releases/releases)
+[查看 Android 更新说明](https://github.com/jtmyd-top/XPIG-Releases/releases/tag/android-v1.2.22) · [查看 Windows 更新说明](https://github.com/jtmyd-top/XPIG-Releases/releases/tag/windows-v1.1.18) · [浏览全部发布记录](https://github.com/jtmyd-top/XPIG-Releases/releases)
 
-本次更新：改善连接恢复与智能分流默认体验；Windows 完善 TUN 与局域网共享端口处理，并继续优化暗色连接界面。
+原版更新：修复局域网共享恢复及监听端口状态显示。
 
 ## 功能一览
 
@@ -61,30 +78,30 @@
 
 ## 校验下载文件
 
-每个平台的 Release 都附带 `SHA256SUMS.txt`，可用于核对下载完整性。校验值不能代替数字签名。
+各版本的 Release 都附带 SHA-256 校验文件，可用于核对下载完整性。校验值不能代替数字签名。
 
 <details>
-<summary><b>展开查看当前版本 SHA-256 与校验方法</b></summary>
+<summary><b>展开查看原版稳定包 SHA-256 与校验方法</b></summary>
 
-**Android 1.2.17**
+**Android 1.2.22**
 
 ```text
-68ebee4f4f1935447cc233a688a9540566b03e98156fbb6bbd34ba531f7d30eb  xpig-client-v1.2.17.apk
+76d6dd854403fede748a643e9b7cf1f6589f6502329e64fcd23b08cfd1af7671  xpig-client-v1.2.22.apk
 ```
 
-**Windows 1.1.12**
+**Windows 1.1.18**
 
 ```text
-cb05fba1f6570efdb035c335cbff63a9a716a938b7ce79243987c7d108be87a4  xpig-windows-1.1.12-x64-setup.exe
+024ddf796125a319b7687bf08d181ef83197c1febb0c4b5eba81079503a6cdf0  xpig-windows-1.1.18-x64-setup.exe
 ```
 
 Windows PowerShell 中，可将文件路径替换为你实际下载的位置：
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath '.\xpig-windows-1.1.12-x64-setup.exe'
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\xpig-windows-1.1.18-x64-setup.exe'
 ```
 
-[下载 Android 校验文件](https://github.com/jtmyd-top/XPIG-Releases/releases/download/android-v1.2.17/SHA256SUMS.txt) · [下载 Windows 校验文件](https://github.com/jtmyd-top/XPIG-Releases/releases/download/windows-v1.1.12/SHA256SUMS.txt)
+[下载 Android 校验文件](https://github.com/jtmyd-top/XPIG-Releases/releases/download/android-v1.2.22/android-SHA256SUMS.txt) · [下载 Windows 校验文件](https://github.com/jtmyd-top/XPIG-Releases/releases/download/windows-v1.1.18/windows-SHA256SUMS.txt)
 
 </details>
 
@@ -92,15 +109,15 @@ Get-FileHash -Algorithm SHA256 -LiteralPath '.\xpig-windows-1.1.12-x64-setup.exe
 
 **为什么手机端与电脑端版本号不同？**
 
-两个平台分别发布和迭代，Android 1.2.17 与 Windows 1.1.12 是各自当前提供的版本。
+XPIG 1.x 的两个平台独立迭代。Next 预览版使用单独的更新通道。
 
 **GitHub 下载较慢怎么办？**
 
-使用下载表格中的“直连镜像”，文件内容与 GitHub 成品一致。
+原版可使用稳定版下载表格中的「直连镜像」。Next 预览版请使用上方独立入口。
 
 **应该下载 Assets 中的哪一个文件？**
 
-Android 选择 `.apk`，Windows 选择 `x64-setup.exe`。`Source code (zip / tar.gz)` 是 GitHub 自动生成的仓库快照，里面只有下载说明和品牌图片，不是客户端源码，也不是安装包。
+Android 选择 `.apk`，Windows 选择 `x64-setup.exe`。`Source code (zip / tar.gz)` 是 GitHub 自动生成的仓库快照，里面包括下载说明、更新清单和品牌图片，不是客户端源码，也不是安装包。
 
 **连接或账户问题在哪里反馈？**
 
