@@ -6,7 +6,7 @@
 
 轻松连接 · 自由分流 · 个性外观
 
-**[XPIG Next 2.0.0 正式版](https://github.com/jtmyd-top/XPIG-Releases/releases/tag/next-v2.0.0)**　·　[Windows 安装版](https://github.com/jtmyd-top/XPIG-Releases/releases/download/next-v2.0.0/XPIG-Next-2.0.0-Windows-x64-Setup.exe)　·　[Windows 便携版](https://github.com/jtmyd-top/XPIG-Releases/releases/download/next-v2.0.0/XPIG-Next-2.0.0-Windows-x64-Portable.zip)　·　[Android](https://github.com/jtmyd-top/XPIG-Releases/releases/download/next-v2.0.0/XPIG-Next-2.0.0-Android-arm64.apk)
+**[XPIG Next 2.0.1 正式版](https://github.com/jtmyd-top/XPIG-Releases/releases/tag/next-v2.0.1)**　·　[Windows 安装版](https://github.com/jtmyd-top/XPIG-Releases/releases/download/next-v2.0.1/XPIG-Next-2.0.1-Windows-x64-Setup.exe)　·　[Windows 便携版](https://github.com/jtmyd-top/XPIG-Releases/releases/download/next-v2.0.1/XPIG-Next-2.0.1-Windows-x64-Portable.zip)　·　[Android](https://github.com/jtmyd-top/XPIG-Releases/releases/download/next-v2.0.1/XPIG-Next-2.0.1-Android-arm64.apk)
 
 XPIG 1.x 稳定版
 
@@ -21,17 +21,19 @@ XPIG 1.x 稳定版
 
 ## 下载客户端
 
-### XPIG Next 2.0.0 正式版
+### XPIG Next 2.0.1 正式版
 
-[更新说明与校验文件](https://github.com/jtmyd-top/XPIG-Releases/releases/tag/next-v2.0.0) · 更新进度在一个窗口内显示，局域网共享可选免认证或临时密码。
+[更新说明与校验文件](https://github.com/jtmyd-top/XPIG-Releases/releases/tag/next-v2.0.1) · Windows 安装程序会自动修复影响系统代理的低完整性文件标记。Windows 和 Android 改进了节点地区图标识别。
 
 | 平台 | 版本 | 下载 |
 | :--- | :--- | :--- |
-| Windows 10 / 11 · x64 | 2.0.0.220 | [**安装程序 EXE**](https://github.com/jtmyd-top/XPIG-Releases/releases/download/next-v2.0.0/XPIG-Next-2.0.0-Windows-x64-Setup.exe) |
-| Windows 10 / 11 · x64 | 2.0.0.220 | [**便携版 ZIP**](https://github.com/jtmyd-top/XPIG-Releases/releases/download/next-v2.0.0/XPIG-Next-2.0.0-Windows-x64-Portable.zip) |
-| Android 10 及以上 · ARM64 | 2.0.0 · 构建 20020 | [**安装包 APK**](https://github.com/jtmyd-top/XPIG-Releases/releases/download/next-v2.0.0/XPIG-Next-2.0.0-Android-arm64.apk) |
+| Windows 10 / 11 · x64 | 2.0.1.223 | [**安装程序 EXE**](https://github.com/jtmyd-top/XPIG-Releases/releases/download/next-v2.0.1/XPIG-Next-2.0.1-Windows-x64-Setup.exe) |
+| Windows 10 / 11 · x64 | 2.0.1.223 | [**便携版 ZIP**](https://github.com/jtmyd-top/XPIG-Releases/releases/download/next-v2.0.1/XPIG-Next-2.0.1-Windows-x64-Portable.zip) |
+| Android 10 及以上 · ARM64 | 2.0.1 · 构建 20023 | [**安装包 APK**](https://github.com/jtmyd-top/XPIG-Releases/releases/download/next-v2.0.1/XPIG-Next-2.0.1-Android-arm64.apk) |
 
-Next 与原版 1.x 独立安装。Fix 18 / 19 可通过启动提示或「设置 → 检查更新」升级，新版更新窗口自 2.0.0 起生效。Windows 使用自签名证书，并非系统默认信任的商业签名，可能出现 SmartScreen 提示。请核对来源和文件校验值。
+**旧版 XPIG Next 可直接下载对应安装包覆盖升级，无需卸载。** 2.0.0 用户也可在「设置 → 检查更新」中升级。Fix 18 / 19 通过应用内更新会先升至 2.0.0，再检查一次即可。原版 1.x 与 Next 独立安装。
+
+Windows 仍使用自签名证书，系统可能显示 SmartScreen 提示。请确认下载来源，并核对 [SHA-256 校验文件](https://github.com/jtmyd-top/XPIG-Releases/releases/download/next-v2.0.1/XPIG-Next-2.0.1-SHA256SUMS.txt)。
 
 ### XPIG 1.x 稳定版
 
@@ -46,7 +48,7 @@ Next 与原版 1.x 独立安装。Fix 18 / 19 可通过启动提示或「设置 
 
 [查看 Android 更新说明](https://github.com/jtmyd-top/XPIG-Releases/releases/tag/android-v1.2.22) · [查看 Windows 更新说明](https://github.com/jtmyd-top/XPIG-Releases/releases/tag/windows-v1.1.18) · [浏览全部发布记录](https://github.com/jtmyd-top/XPIG-Releases/releases)
 
-原版更新：修复局域网共享恢复及监听端口状态显示。
+原版更新修复了局域网共享恢复及监听端口状态显示。
 
 ## 功能一览
 
@@ -65,17 +67,17 @@ Next 与原版 1.x 独立安装。Fix 18 / 19 可通过启动提示或「设置 
 
 1. 下载上方 `.apk` 文件，在手机上打开安装。
 2. 首次安装时，按系统提示允许当前浏览器或文件管理器安装应用。
-3. 打开 XPIG 并登录；首次连接时允许系统 VPN 授权。
+3. 打开 XPIG 并登录，首次连接时允许系统 VPN 授权。
 
 同一系列的已有版本可以直接覆盖安装。请使用本仓库或应用内提供的安装包，以保持签名一致并保留现有数据。
 
 ### Windows
 
-1. 下载上方 `x64-setup.exe` 安装程序并运行。
-2. 按向导安装，打开 XPIG 并登录。
-3. 日常更新可在客户端内完成；新版安装程序支持结束旧进程后进行覆盖更新。
+1. 安装版请下载上方的 EXE。如果应用内更新失败，可用浏览器直接下载安装程序。
+2. 升级前请先完成付款并断开连接。运行安装程序，沿用原安装目录即可保留账户和设置。向导会检查主程序和服务程序，自动修复影响系统代理的低完整性标记。
+3. 安装后打开 XPIG Next，重新连接节点即可使用。首次使用请先登录。
 
-便携 ZIP 请完整解压后运行 XPIG-Next.exe，更新时请先退出，保留 Data 文件夹。原版 1.x 仍按原有最低版本策略更新。正常覆盖更新会保留账户及本地设置。
+便携版请先退出客户端，备份并保留 `Data` 目录，完整解压新版 ZIP 后运行 `XPIG-Next.exe`。原版 1.x 仍按原有最低版本策略更新。
 
 ## 校验下载文件
 
@@ -96,7 +98,7 @@ Next 与原版 1.x 独立安装。Fix 18 / 19 可通过启动提示或「设置 
 024ddf796125a319b7687bf08d181ef83197c1febb0c4b5eba81079503a6cdf0  xpig-windows-1.1.18-x64-setup.exe
 ```
 
-Windows PowerShell 中，可将文件路径替换为你实际下载的位置：
+在 Windows PowerShell 中运行以下命令时，请替换为实际下载路径。
 
 ```powershell
 Get-FileHash -Algorithm SHA256 -LiteralPath '.\xpig-windows-1.1.18-x64-setup.exe'
@@ -114,7 +116,7 @@ XPIG 1.x 的两个平台独立迭代。Next 2.0 使用独立的正式更新通�
 
 **GitHub 下载较慢怎么办？**
 
-原版可使用稳定版下载表格中的「直连镜像」。Next 请使用上方独立入口。
+原版可使用稳定版下载表格中的「直连镜像」。Next 可在官网的客户端下载页面选择对应平台。
 
 **应该下载 Assets 中的哪一个文件？**
 
