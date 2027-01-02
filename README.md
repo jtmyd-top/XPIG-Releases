@@ -6,7 +6,7 @@
 
 轻松连接 · 自由分流 · 个性外观
 
-**[XPIG Next 2.0.2 正式版](https://github.com/jtmyd-top/XPIG-Releases/releases/tag/next-v2.0.2)**　·　[Windows 安装版](https://github.com/jtmyd-top/XPIG-Releases/releases/download/next-v2.0.2/XPIG-Next-2.0.2-Windows-x64-Setup.exe)　·　[Windows 便携版](https://github.com/jtmyd-top/XPIG-Releases/releases/download/next-v2.0.2/XPIG-Next-2.0.2-Windows-x64-Portable.zip)　·　[Android](https://github.com/jtmyd-top/XPIG-Releases/releases/download/next-v2.0.2/XPIG-Next-2.0.2-Android-arm64.apk)
+**[XPIG Next 2.0.3 正式版](https://github.com/jtmyd-top/XPIG-Releases/releases/tag/next-v2.0.3)**　·　[Windows 安装版](https://github.com/jtmyd-top/XPIG-Releases/releases/download/next-v2.0.3/XPIG-Next-2.0.3-Windows-x64-Setup.exe)　·　[Windows 便携版](https://github.com/jtmyd-top/XPIG-Releases/releases/download/next-v2.0.3/XPIG-Next-2.0.3-Windows-x64-Portable.zip)　·　[Android](https://github.com/jtmyd-top/XPIG-Releases/releases/download/next-v2.0.3/XPIG-Next-2.0.3-Android-arm64.apk)
 
 XPIG 1.x 稳定版
 
@@ -21,19 +21,19 @@ XPIG 1.x 稳定版
 
 ## 下载客户端
 
-### XPIG Next 2.0.2 正式版
+### XPIG Next 2.0.3 正式版
 
-[更新说明与校验文件](https://github.com/jtmyd-top/XPIG-Releases/releases/tag/next-v2.0.2) · Windows 和 Android 支持三个域名自动切换，接口和订阅读取优先使用最近可用域名。登录、下单和付款等提交只发送一次，网络异常请先核对原记录。
+[更新说明与校验文件](https://github.com/jtmyd-top/XPIG-Releases/releases/tag/next-v2.0.3) · Windows 和 Android 连接期间都可以直接切换智能分流、全局代理和直连。Windows 也可以从托盘切换。新连接按新模式分流，已经建立的连接沿用原路径。
 
 | 平台 | 版本 | 下载 |
 | :--- | :--- | :--- |
-| Windows 10 / 11 · x64 | 2.0.2.224 | [**安装程序 EXE**](https://github.com/jtmyd-top/XPIG-Releases/releases/download/next-v2.0.2/XPIG-Next-2.0.2-Windows-x64-Setup.exe) |
-| Windows 10 / 11 · x64 | 2.0.2.224 | [**便携版 ZIP**](https://github.com/jtmyd-top/XPIG-Releases/releases/download/next-v2.0.2/XPIG-Next-2.0.2-Windows-x64-Portable.zip) |
-| Android 10 及以上 · ARM64 | 2.0.2 · 构建 20024 | [**安装包 APK**](https://github.com/jtmyd-top/XPIG-Releases/releases/download/next-v2.0.2/XPIG-Next-2.0.2-Android-arm64.apk) |
+| Windows 10 / 11 · x64 | 2.0.3.225 | [**安装程序 EXE**](https://github.com/jtmyd-top/XPIG-Releases/releases/download/next-v2.0.3/XPIG-Next-2.0.3-Windows-x64-Setup.exe) |
+| Windows 10 / 11 · x64 | 2.0.3.225 | [**便携版 ZIP**](https://github.com/jtmyd-top/XPIG-Releases/releases/download/next-v2.0.3/XPIG-Next-2.0.3-Windows-x64-Portable.zip) |
+| Android 10 及以上 · ARM64 | 2.0.3 · 构建 20025 | [**安装包 APK**](https://github.com/jtmyd-top/XPIG-Releases/releases/download/next-v2.0.3/XPIG-Next-2.0.3-Android-arm64.apk) |
 
 **旧版 XPIG Next 可直接下载对应安装包覆盖升级，无需卸载。** 2.0.0 用户也可在「设置 → 检查更新」中升级。Fix 18 / 19 通过应用内更新会先升至 2.0.0，再检查一次即可。原版 1.x 与 Next 独立安装。
 
-Windows 仍使用自签名证书，系统可能显示 SmartScreen 提示。请确认下载来源，并核对 [SHA-256 校验文件](https://github.com/jtmyd-top/XPIG-Releases/releases/download/next-v2.0.2/XPIG-Next-2.0.2-SHA256SUMS.txt)。
+Windows 仍使用自签名证书，系统可能显示 SmartScreen 提示。请确认下载来源，并核对 [SHA-256 校验文件](https://github.com/jtmyd-top/XPIG-Releases/releases/download/next-v2.0.3/XPIG-Next-2.0.3-SHA256SUMS.txt)。
 
 ### XPIG 1.x 稳定版
 
